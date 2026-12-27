@@ -175,27 +175,6 @@ assign OD = core[AD];
 endmodule
 
 
-module LineDBuf
-(
-	input 		 rC,
-	input  [9:0] rA,
-	output [6:0] rD,
-	input			 rE,
-
-	input			 wC,
-	input	 [9:0] wA,
-	input  [6:0] wD,
-	input			 wE
-);
-
-DPRAM1024_7 core(
-	rA,wA,
-	rC,wC,
-	7'd0,wD,
-	rE,wE,
-	rD
-);
-	
-endmodule
+// FES: LineDBuf now infers the sprite RAM in fes_linebuf.v for Agilex 5.
 
 
