@@ -93,12 +93,14 @@ module SOLOMON_CLKGEN
 	output		CLK24M,
 	output		CLK12M,
 	output		CLK6M,
-	output reg	CLK4M,
+	output reg	CLK4M = 1'b0, // FES: specify the power-up phase for timing.
 	output		CLK3M,
 	output		CLK1M5
 );
 
-reg [4:0] CLKS;
+// FES: make the divider's existing FPGA zero power-up state explicit, so its
+// generated-clock constraints have a deterministic phase.
+reg [4:0] CLKS = 5'd0;
 always @( posedge MCLK ) CLKS <= CLKS+1;
 
 assign CLK24M = CLKS[0];
@@ -107,7 +109,7 @@ assign CLK6M  = CLKS[2];
 assign CLK3M  = CLKS[3];
 assign CLK1M5 = CLKS[4];
 
-reg [2:0] count;
+reg [2:0] count = 3'd0;
 always @( posedge MCLK ) begin
 	if (count > 3'd5) begin
 		count <= count - 3'd5;

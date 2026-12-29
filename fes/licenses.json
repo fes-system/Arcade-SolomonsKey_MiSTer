@@ -1,0 +1,139 @@
+{
+  "expression": "BSD-3-Clause AND GPL-3.0-only AND GPL-3.0-or-later",
+  "files": [
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [],
+      "license": "GPL-3.0-only",
+      "path": "Arcade-SolomonsKey.sv"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2001-2002 Daniel Wallner (jesus@opencores.org)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/CPU/T80.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2001-2002 Daniel Wallner (jesus@opencores.org)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/CPU/T80_ALU.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2001-2002 Daniel Wallner (jesus@opencores.org)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/CPU/T80_MCode.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2001-2002 Daniel Wallner (jesus@opencores.org)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/CPU/T80_Pack.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2002 Daniel Wallner (jesus@opencores.org)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/CPU/T80_Reg.vhd"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) 2001-2002 Daniel Wallner (jesus@opencores.org)"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/CPU/T80s.vhd"
+    },
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [
+        "Copyright (c) 2014,19 MiSTer-X"
+      ],
+      "license": "GPL-3.0-only",
+      "path": "rtl/SOLOMON.v"
+    },
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [
+        "Copyright (c) 2014,19 MiSTer-X"
+      ],
+      "license": "GPL-3.0-only",
+      "path": "rtl/SOLOMON_MAIN.v"
+    },
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [
+        "Copyright (c) 2014,19 MiSTer-X"
+      ],
+      "license": "GPL-3.0-only",
+      "path": "rtl/SOLOMON_ROMS.v"
+    },
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [
+        "Copyright (c) 2014,19 MiSTer-X"
+      ],
+      "license": "GPL-3.0-only",
+      "path": "rtl/SOLOMON_SOUND.v"
+    },
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [
+        "Copyright (c) 2014,19 MiSTer-X"
+      ],
+      "license": "GPL-3.0-only",
+      "path": "rtl/SOLOMON_VIDEO.v"
+    },
+    {
+      "basis": "header",
+      "copyright": [
+        "Copyright (c) MikeJ - Jan 2005"
+      ],
+      "license": "BSD-3-Clause",
+      "path": "rtl/YM2149_linmix_sep.vhd"
+    },
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [],
+      "license": "GPL-3.0-only",
+      "path": "rtl/abusdriver.v"
+    },
+    {
+      "basis": "header",
+      "copyright": [],
+      "license": "GPL-3.0-or-later",
+      "path": "rtl/fes_linebuf.v"
+    },
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [
+        "Copyright (c) 2014 MiSTer-X"
+      ],
+      "license": "GPL-3.0-only",
+      "path": "rtl/mems.v"
+    },
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [],
+      "license": "GPL-3.0-only",
+      "path": "rtl/z80ip.v"
+    }
+  ],
+  "format": 1,
+  "problems": [],
+  "project": "Arcade-SolomonsKey",
+  "root_licence_files": [
+    "LICENSE"
+  ]
+}
