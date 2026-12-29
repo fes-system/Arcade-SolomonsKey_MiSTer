@@ -15,3 +15,6 @@ High scores are not saved.
 - The sprite line buffer uses inferred 1024 × 7 RAM with the original
   scan clear and two registered stages. The build excludes the
   Cyclone V RAM wrapper.
+- The game divider's power-up phase is explicit and its clocks are timed in
+  `fes/port.sdc`. The PSG envelope load uses the clocked shape-write event
+  instead of treating its internal reset pulse as a fabric clock.
