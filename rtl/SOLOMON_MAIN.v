@@ -83,17 +83,25 @@ reg [3:0] fNMI;
 reg [1:0] fCRE;
 wire      bNMI = (fNMI!=0);
 wire		 bCRE = (fCRE==0);
+// FES: capture live edge-history inputs on ACL, not in an asynchronous reset
+// branch. Suppress edge detection for the first clock after reset release so
+// a held coin or blanking level is sampled without creating a false edge.
+reg reset_sample;
+always @(posedge ACL or posedge RESET) begin
+	if (RESET) reset_sample <= 1'b1;
+	else reset_sample <= 1'b0;
+end
+always @(posedge ACL) begin
+	pVBLK <= VBLK;
+	if (RESET || reset_sample || ((VBLK ^ pVBLK) & VBLK)) pCOIN <= COIN;
+end
 always @( posedge ACL or posedge RESET ) begin
 	if (RESET) begin
-		pVBLK <= VBLK;
-		pCOIN <= COIN;
 		fNMI  <= 0;
 		fCRE  <= 0;
 	end
 	else begin
-		pVBLK <= VBLK;
-		if ((VBLK^pVBLK)&VBLK) begin
-			pCOIN <= COIN;
+		if (!reset_sample && ((VBLK^pVBLK)&VBLK)) begin
 			fCRE  <= ((COIN^pCOIN)&COIN) ? 3 : bCRE ? 0 : (fCRE-1);
 			fNMI  <= 15;
 		end

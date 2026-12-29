@@ -18,3 +18,6 @@ High scores are not saved.
 - The game divider's power-up phase is explicit and its clocks are timed in
   `fes/port.sdc`. The PSG envelope load uses the clocked shape-write event
   instead of treating its internal reset pulse as a fabric clock.
+- Coin and blanking edge history is sampled on the CPU clock. On reset release
+  the first clock samples both levels without creating an edge; an input edge
+  in that first sampling interval is not reported.
